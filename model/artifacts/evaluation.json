@@ -1,0 +1,198 @@
+{
+  "dataset_rows": {
+    "raw": 2830743,
+    "removed_heartbleed": 11,
+    "removed_nan_or_infinite": 2867,
+    "removed_negative": 115,
+    "used": 2827750,
+    "per_class": {
+      "Normal": 2271205,
+      "DoS": 251712,
+      "Port Scan": 158804,
+      "DDoS": 128025,
+      "Brute Force": 13832,
+      "Web Attack": 2180,
+      "Botnet": 1956,
+      "Infiltration": 36
+    }
+  },
+  "test": {
+    "rows": 565550,
+    "accuracy": 0.9967,
+    "always_normal_accuracy": 0.8032,
+    "macro_f1": 0.8468,
+    "attack_vs_normal": {
+      "precision": 0.9908,
+      "recall": 0.9925,
+      "false_positives_per_10k_normal": 22.52
+    },
+    "per_class": {
+      "Botnet": {
+        "precision": 0.5915,
+        "recall": 0.6777,
+        "f1": 0.6317,
+        "support": 391
+      },
+      "Brute Force": {
+        "precision": 0.9942,
+        "recall": 0.9946,
+        "f1": 0.9944,
+        "support": 2767
+      },
+      "DDoS": {
+        "precision": 0.9997,
+        "recall": 0.9993,
+        "f1": 0.9995,
+        "support": 25605
+      },
+      "DoS": {
+        "precision": 0.9889,
+        "recall": 0.9937,
+        "f1": 0.9913,
+        "support": 50342
+      },
+      "Infiltration": {
+        "precision": 1.0,
+        "recall": 0.8571,
+        "f1": 0.9231,
+        "support": 7
+      },
+      "Normal": {
+        "precision": 0.9982,
+        "recall": 0.9977,
+        "f1": 0.998,
+        "support": 454241
+      },
+      "Port Scan": {
+        "precision": 0.9934,
+        "recall": 0.9994,
+        "f1": 0.9964,
+        "support": 31761
+      },
+      "Web Attack": {
+        "precision": 0.4964,
+        "recall": 0.1583,
+        "f1": 0.24,
+        "support": 436
+      }
+    },
+    "confusion_matrix": {
+      "classes": [
+        "Botnet",
+        "Brute Force",
+        "DDoS",
+        "DoS",
+        "Infiltration",
+        "Normal",
+        "Port Scan",
+        "Web Attack"
+      ],
+      "rows_true_columns_predicted": [
+        [
+          265,
+          0,
+          0,
+          0,
+          0,
+          126,
+          0,
+          0
+        ],
+        [
+          0,
+          2752,
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          25588,
+          1,
+          0,
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          50026,
+          0,
+          304,
+          7,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          183,
+          16,
+          7,
+          551,
+          0,
+          453218,
+          203,
+          63
+        ],
+        [
+          0,
+          0,
+          0,
+          9,
+          0,
+          7,
+          31743,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          367,
+          0,
+          69
+        ]
+      ]
+    }
+  },
+  "test_alerts": {
+    "threshold": 0.85,
+    "share_alerted": {
+      "Botnet": 0.3708,
+      "Brute Force": 0.991,
+      "DDoS": 0.9985,
+      "DoS": 0.982,
+      "Infiltration": 0.0,
+      "Port Scan": 0.9927,
+      "Web Attack": 0.0849
+    },
+    "false_alerts_per_10k_normal": 9.86
+  },
+  "test_excluding_vectors_seen_in_training": {
+    "share_of_test_rows_seen": 0.1779,
+    "rows": 464934,
+    "accuracy": 0.9977,
+    "macro_f1": 0.8402,
+    "attack_vs_normal": {
+      "precision": 0.994,
+      "recall": 0.9924,
+      "false_positives_per_10k_normal": 12.11
+    }
+  }
+}

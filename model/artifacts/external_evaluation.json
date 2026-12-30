@@ -1,0 +1,134 @@
+{
+  "IoT-23_Honeypot-4-1": {
+    "model_version": "3.0.0",
+    "flows_classified": 1717,
+    "flows_not_classified": {
+      "single_packet": 90
+    },
+    "flows_unmatched": 0,
+    "flows_ambiguous": 0,
+    "flows_by_truth": {
+      "Benign": {
+        "judged": 1717,
+        "alerted": 0
+      }
+    },
+    "seconds": 4.7,
+    "ground_truth_connections": {
+      "Benign": {
+        "total": 452,
+        "scored": 451,
+        "flagged_as_attack": 0
+      }
+    },
+    "predicted_labels_by_truth": {
+      "Benign": {
+        "Normal": 1717
+      }
+    }
+  },
+  "IoT-23_Malware-8-1": {
+    "model_version": "3.0.0",
+    "flows_classified": 3559,
+    "flows_not_classified": {
+      "single_packet": 19
+    },
+    "flows_unmatched": 0,
+    "flows_ambiguous": 0,
+    "flows_by_truth": {
+      "Benign": {
+        "judged": 1503,
+        "alerted": 0
+      },
+      "C&C": {
+        "judged": 2056,
+        "alerted": 0
+      }
+    },
+    "seconds": 4.9,
+    "ground_truth_connections": {
+      "Benign": {
+        "total": 2181,
+        "scored": 2162,
+        "flagged_as_attack": 0
+      },
+      "C&C": {
+        "total": 8222,
+        "scored": 8222,
+        "flagged_as_attack": 0
+      }
+    },
+    "predicted_labels_by_truth": {
+      "Benign": {
+        "Normal": 1503
+      },
+      "C&C": {
+        "Normal": 2056
+      }
+    }
+  },
+  "IoT-23_Malware-34-1": {
+    "model_version": "3.0.0",
+    "flows_classified": 6029,
+    "flows_not_classified": {
+      "single_packet": 1884
+    },
+    "flows_unmatched": 0,
+    "flows_ambiguous": 0,
+    "flows_by_truth": {
+      "Benign": {
+        "judged": 787,
+        "alerted": 0
+      },
+      "C&C": {
+        "judged": 5234,
+        "alerted": 0
+      },
+      "DDoS": {
+        "judged": 5,
+        "alerted": 0
+      },
+      "PartOfAHorizontalPortScan": {
+        "judged": 3,
+        "alerted": 0
+      }
+    },
+    "seconds": 45.7,
+    "ground_truth_connections": {
+      "Benign": {
+        "total": 1923,
+        "scored": 1312,
+        "flagged_as_attack": 0
+      },
+      "C&C": {
+        "total": 6706,
+        "scored": 6704,
+        "flagged_as_attack": 0
+      },
+      "DDoS": {
+        "total": 14394,
+        "scored": 14188,
+        "flagged_as_attack": 0
+      },
+      "PartOfAHorizontalPortScan": {
+        "total": 122,
+        "scored": 19,
+        "flagged_as_attack": 0
+      }
+    },
+    "predicted_labels_by_truth": {
+      "Benign": {
+        "Normal": 787
+      },
+      "C&C": {
+        "Normal": 5234
+      },
+      "DDoS": {
+        "Normal": 5
+      },
+      "PartOfAHorizontalPortScan": {
+        "Normal": 3
+      }
+    }
+  }
+}

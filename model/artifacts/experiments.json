@@ -1,0 +1,478 @@
+{
+  "split": "validation (20% of the training data)",
+  "trees": 40,
+  "results": {
+    "all features": {
+      "accuracy": 0.9967,
+      "macro_f1": 0.7887,
+      "attack_vs_normal": {
+        "precision": 0.9928,
+        "recall": 0.9908,
+        "false_positives_per_10k_normal": 17.64
+      },
+      "per_class": {
+        "Botnet": {
+          "precision": 0.8268,
+          "recall": 0.4728,
+          "f1": 0.6016,
+          "support": 313
+        },
+        "Brute Force": {
+          "precision": 0.9919,
+          "recall": 0.9932,
+          "f1": 0.9925,
+          "support": 2213
+        },
+        "DDoS": {
+          "precision": 0.9999,
+          "recall": 0.9987,
+          "f1": 0.9993,
+          "support": 20484
+        },
+        "DoS": {
+          "precision": 0.9897,
+          "recall": 0.9924,
+          "f1": 0.9911,
+          "support": 40274
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1": 0.5,
+          "support": 6
+        },
+        "Normal": {
+          "precision": 0.9977,
+          "recall": 0.9982,
+          "f1": 0.998,
+          "support": 363393
+        },
+        "Port Scan": {
+          "precision": 0.9932,
+          "recall": 0.9995,
+          "f1": 0.9963,
+          "support": 25408
+        },
+        "Web Attack": {
+          "precision": 0.8103,
+          "recall": 0.1347,
+          "f1": 0.231,
+          "support": 349
+        }
+      }
+    },
+    "without destination port": {
+      "accuracy": 0.9841,
+      "macro_f1": 0.7505,
+      "attack_vs_normal": {
+        "precision": 0.9447,
+        "recall": 0.9763,
+        "false_positives_per_10k_normal": 140.15
+      },
+      "per_class": {
+        "Botnet": {
+          "precision": 0.8523,
+          "recall": 0.4058,
+          "f1": 0.5498,
+          "support": 313
+        },
+        "Brute Force": {
+          "precision": 0.9994,
+          "recall": 0.7763,
+          "f1": 0.8739,
+          "support": 2213
+        },
+        "DDoS": {
+          "precision": 0.9986,
+          "recall": 0.9975,
+          "f1": 0.9981,
+          "support": 20484
+        },
+        "DoS": {
+          "precision": 0.8899,
+          "recall": 0.974,
+          "f1": 0.93,
+          "support": 40274
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1": 0.5,
+          "support": 6
+        },
+        "Normal": {
+          "precision": 0.9942,
+          "recall": 0.986,
+          "f1": 0.9901,
+          "support": 363393
+        },
+        "Port Scan": {
+          "precision": 0.9923,
+          "recall": 0.9994,
+          "f1": 0.9958,
+          "support": 25408
+        },
+        "Web Attack": {
+          "precision": 0.9143,
+          "recall": 0.0917,
+          "f1": 0.1667,
+          "support": 349
+        }
+      }
+    },
+    "destination port only": {
+      "accuracy": 0.8416,
+      "macro_f1": 0.3633,
+      "attack_vs_normal": {
+        "precision": 0.6408,
+        "recall": 0.9791,
+        "false_positives_per_10k_normal": 1344.58
+      },
+      "per_class": {
+        "Botnet": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 313
+        },
+        "Brute Force": {
+          "precision": 0.5973,
+          "recall": 0.5743,
+          "f1": 0.5856,
+          "support": 2213
+        },
+        "DDoS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20484
+        },
+        "DoS": {
+          "precision": 0.4075,
+          "recall": 1.0,
+          "f1": 0.5791,
+          "support": 40274
+        },
+        "Infiltration": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        },
+        "Normal": {
+          "precision": 0.9941,
+          "recall": 0.8655,
+          "f1": 0.9254,
+          "support": 363393
+        },
+        "Port Scan": {
+          "precision": 0.7039,
+          "recall": 0.9722,
+          "f1": 0.8166,
+          "support": 25408
+        },
+        "Web Attack": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 349
+        }
+      }
+    },
+    "without packet length std": {
+      "accuracy": 0.9967,
+      "macro_f1": 0.7616,
+      "attack_vs_normal": {
+        "precision": 0.9927,
+        "recall": 0.9907,
+        "false_positives_per_10k_normal": 17.78
+      },
+      "per_class": {
+        "Botnet": {
+          "precision": 0.8286,
+          "recall": 0.4633,
+          "f1": 0.5943,
+          "support": 313
+        },
+        "Brute Force": {
+          "precision": 0.9919,
+          "recall": 0.995,
+          "f1": 0.9935,
+          "support": 2213
+        },
+        "DDoS": {
+          "precision": 0.9999,
+          "recall": 0.9986,
+          "f1": 0.9992,
+          "support": 20484
+        },
+        "DoS": {
+          "precision": 0.9895,
+          "recall": 0.9924,
+          "f1": 0.991,
+          "support": 40274
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 0.1667,
+          "f1": 0.2857,
+          "support": 6
+        },
+        "Normal": {
+          "precision": 0.9977,
+          "recall": 0.9982,
+          "f1": 0.998,
+          "support": 363393
+        },
+        "Port Scan": {
+          "precision": 0.9932,
+          "recall": 0.9994,
+          "f1": 0.9963,
+          "support": 25408
+        },
+        "Web Attack": {
+          "precision": 0.8,
+          "recall": 0.1375,
+          "f1": 0.2347,
+          "support": 349
+        }
+      }
+    },
+    "all features, balanced": {
+      "accuracy": 0.9911,
+      "macro_f1": 0.7909,
+      "attack_vs_normal": {
+        "precision": 0.9596,
+        "recall": 0.9969,
+        "false_positives_per_10k_normal": 102.89
+      },
+      "per_class": {
+        "Botnet": {
+          "precision": 0.3456,
+          "recall": 0.7827,
+          "f1": 0.4795,
+          "support": 313
+        },
+        "Brute Force": {
+          "precision": 0.9696,
+          "recall": 0.9959,
+          "f1": 0.9826,
+          "support": 2213
+        },
+        "DDoS": {
+          "precision": 0.9995,
+          "recall": 0.9987,
+          "f1": 0.9991,
+          "support": 20484
+        },
+        "DoS": {
+          "precision": 0.9798,
+          "recall": 0.9962,
+          "f1": 0.9879,
+          "support": 40274
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 6
+        },
+        "Normal": {
+          "precision": 0.9992,
+          "recall": 0.9897,
+          "f1": 0.9944,
+          "support": 363393
+        },
+        "Port Scan": {
+          "precision": 0.9932,
+          "recall": 0.9998,
+          "f1": 0.9964,
+          "support": 25408
+        },
+        "Web Attack": {
+          "precision": 0.1253,
+          "recall": 0.9083,
+          "f1": 0.2202,
+          "support": 349
+        }
+      }
+    },
+    "all features, sqrt weights": {
+      "accuracy": 0.9921,
+      "macro_f1": 0.7865,
+      "attack_vs_normal": {
+        "precision": 0.9654,
+        "recall": 0.9958,
+        "false_positives_per_10k_normal": 87.51
+      },
+      "per_class": {
+        "Botnet": {
+          "precision": 0.5392,
+          "recall": 0.6805,
+          "f1": 0.6017,
+          "support": 313
+        },
+        "Brute Force": {
+          "precision": 0.9852,
+          "recall": 0.9955,
+          "f1": 0.9903,
+          "support": 2213
+        },
+        "DDoS": {
+          "precision": 0.9997,
+          "recall": 0.9987,
+          "f1": 0.9992,
+          "support": 20484
+        },
+        "DoS": {
+          "precision": 0.9854,
+          "recall": 0.9948,
+          "f1": 0.9901,
+          "support": 40274
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1": 0.5,
+          "support": 6
+        },
+        "Normal": {
+          "precision": 0.999,
+          "recall": 0.9912,
+          "f1": 0.9951,
+          "support": 363393
+        },
+        "Port Scan": {
+          "precision": 0.9932,
+          "recall": 0.9997,
+          "f1": 0.9964,
+          "support": 25408
+        },
+        "Web Attack": {
+          "precision": 0.125,
+          "recall": 0.9026,
+          "f1": 0.2195,
+          "support": 349
+        }
+      }
+    },
+    "all features, mild weights": {
+      "accuracy": 0.9966,
+      "macro_f1": 0.8173,
+      "attack_vs_normal": {
+        "precision": 0.9909,
+        "recall": 0.9921,
+        "false_positives_per_10k_normal": 22.37
+      },
+      "per_class": {
+        "Botnet": {
+          "precision": 0.6267,
+          "recall": 0.5847,
+          "f1": 0.605,
+          "support": 313
+        },
+        "Brute Force": {
+          "precision": 0.9892,
+          "recall": 0.9955,
+          "f1": 0.9923,
+          "support": 2213
+        },
+        "DDoS": {
+          "precision": 0.9999,
+          "recall": 0.9987,
+          "f1": 0.9993,
+          "support": 20484
+        },
+        "DoS": {
+          "precision": 0.9881,
+          "recall": 0.9938,
+          "f1": 0.9909,
+          "support": 40274
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 6
+        },
+        "Normal": {
+          "precision": 0.9981,
+          "recall": 0.9978,
+          "f1": 0.9979,
+          "support": 363393
+        },
+        "Port Scan": {
+          "precision": 0.9932,
+          "recall": 0.9996,
+          "f1": 0.9964,
+          "support": 25408
+        },
+        "Web Attack": {
+          "precision": 0.65,
+          "recall": 0.1862,
+          "f1": 0.2895,
+          "support": 349
+        }
+      }
+    },
+    "all features, deeper trees": {
+      "accuracy": 0.9959,
+      "macro_f1": 0.7614,
+      "attack_vs_normal": {
+        "precision": 0.9889,
+        "recall": 0.9905,
+        "false_positives_per_10k_normal": 27.27
+      },
+      "per_class": {
+        "Botnet": {
+          "precision": 0.6537,
+          "recall": 0.5367,
+          "f1": 0.5895,
+          "support": 313
+        },
+        "Brute Force": {
+          "precision": 0.9906,
+          "recall": 0.9955,
+          "f1": 0.993,
+          "support": 2213
+        },
+        "DDoS": {
+          "precision": 0.9996,
+          "recall": 0.9985,
+          "f1": 0.999,
+          "support": 20484
+        },
+        "DoS": {
+          "precision": 0.9886,
+          "recall": 0.9923,
+          "f1": 0.9904,
+          "support": 40274
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 0.1667,
+          "f1": 0.2857,
+          "support": 6
+        },
+        "Normal": {
+          "precision": 0.9977,
+          "recall": 0.9973,
+          "f1": 0.9975,
+          "support": 363393
+        },
+        "Port Scan": {
+          "precision": 0.9932,
+          "recall": 0.996,
+          "f1": 0.9946,
+          "support": 25408
+        },
+        "Web Attack": {
+          "precision": 0.2448,
+          "recall": 0.2378,
+          "f1": 0.2413,
+          "support": 349
+        }
+      }
+    }
+  }
+}

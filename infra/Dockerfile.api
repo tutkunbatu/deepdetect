@@ -1,0 +1,15 @@
+# Build from the repository root: docker build -f infra/Dockerfile.api -t deepdetect-api .
+FROM python:3.14-slim
+
+WORKDIR /app
+
+COPY api/requirements.txt api/requirements.txt
+COPY model/requirements.txt model/requirements.txt
+RUN pip install --no-cache-dir -r api/requirements.txt -r model/requirements.txt
+
+COPY . .
+RUN useradd --create-home app && chown app /app
+USER app
+
+EXPOSE 8000
+CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]

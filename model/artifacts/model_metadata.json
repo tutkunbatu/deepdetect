@@ -1,0 +1,84 @@
+{
+  "model_version": "3.0.0",
+  "dataset": "CICIDS2017",
+  "feature_cols": [
+    "flow_duration",
+    "pkt_fwd",
+    "pkt_bwd",
+    "bytes_fwd",
+    "bytes_bwd",
+    "pkt_len_mean",
+    "pkt_len_std",
+    "pkt_len_max",
+    "fwd_iat_mean",
+    "bwd_iat_mean",
+    "flow_bytes_per_sec",
+    "flow_pkts_per_sec",
+    "down_up_ratio",
+    "dst_port"
+  ],
+  "classes": [
+    "Botnet",
+    "Brute Force",
+    "DDoS",
+    "DoS",
+    "Infiltration",
+    "Normal",
+    "Port Scan",
+    "Web Attack"
+  ],
+  "accuracy": 0.9967,
+  "macro_f1": 0.8468,
+  "per_class_f1": {
+    "Botnet": 0.6317,
+    "Brute Force": 0.9944,
+    "DDoS": 0.9995,
+    "DoS": 0.9913,
+    "Infiltration": 0.9231,
+    "Normal": 0.998,
+    "Port Scan": 0.9964,
+    "Web Attack": 0.24
+  },
+  "top10_features": [
+    {
+      "feature": "pkt_len_std",
+      "importance": 0.1387
+    },
+    {
+      "feature": "bytes_fwd",
+      "importance": 0.12879
+    },
+    {
+      "feature": "pkt_len_mean",
+      "importance": 0.11865
+    },
+    {
+      "feature": "bytes_bwd",
+      "importance": 0.1036
+    },
+    {
+      "feature": "pkt_len_max",
+      "importance": 0.10052
+    },
+    {
+      "feature": "dst_port",
+      "importance": 0.0974
+    },
+    {
+      "feature": "pkt_fwd",
+      "importance": 0.05634
+    },
+    {
+      "feature": "flow_pkts_per_sec",
+      "importance": 0.05384
+    },
+    {
+      "feature": "flow_bytes_per_sec",
+      "importance": 0.05381
+    },
+    {
+      "feature": "fwd_iat_mean",
+      "importance": 0.04921
+    }
+  ]
+}
