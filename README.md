@@ -43,6 +43,13 @@ flowchart TD
 
 ## Getting started
 
+### Clone the repository
+
+```bash
+git clone https://github.com/tutkunbatu/deepdetect.git
+cd deepdetect
+```
+
 Tested with Python 3.14 and Node.js 24. A trained model is included.
 
 ### 1. Backend
